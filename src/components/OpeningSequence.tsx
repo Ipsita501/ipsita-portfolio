@@ -9,7 +9,7 @@ import { EASE, Magnetic } from './fx';
  * black → studio card → IPSITA → THE SERIES → portrait reveal → role → ▶ PLAY
  */
 const TIMELINE = [
-  { at: 300, beat: 1 }, // studio card
+  { at: 300, beat: 1 }, // name card
   { at: 1900, beat: 2 }, // name
   { at: 2700, beat: 3 }, // THE SERIES
   { at: 3400, beat: 4 }, // portrait
@@ -68,14 +68,30 @@ export default function OpeningSequence({ onDone }: { onDone: () => void }) {
             exit={{ opacity: 0, filter: 'blur(6px)' }}
             transition={{ duration: 0.6 }}
           >
-            <motion.p
-              className="font-sans text-xs font-semibold text-mist sm:text-sm"
-              initial={{ letterSpacing: '0.2em', opacity: 0 }}
-              animate={{ letterSpacing: '0.6em', opacity: 1 }}
-              transition={{ duration: 1.6, ease: EASE }}
-            >
-              {profile.originalLabel}
-            </motion.p>
+            <div className="flex flex-col items-center px-6 text-center">
+              <motion.span
+                className="mb-4 h-px w-16 bg-crimson-2"
+                initial={{ scaleX: 0 }}
+                animate={{ scaleX: 1 }}
+                transition={{ duration: 0.8, ease: EASE }}
+              />
+              <motion.p
+                className="font-sans text-xs font-semibold text-bone sm:text-sm"
+                initial={{ opacity: 0, letterSpacing: '0.2em' }}
+                animate={{ opacity: 1, letterSpacing: '0.45em' }}
+                transition={{ duration: 1.2, ease: EASE }}
+              >
+                {profile.fullName.toUpperCase()}
+              </motion.p>
+              <motion.p
+                className="mt-3 font-serif text-lg italic text-mist sm:text-xl"
+                initial={{ opacity: 0, y: 6 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.5, ease: EASE }}
+              >
+                presents
+              </motion.p>
+            </div>
           </motion.div>
         )}
       </AnimatePresence>

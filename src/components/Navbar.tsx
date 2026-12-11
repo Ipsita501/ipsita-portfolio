@@ -64,11 +64,11 @@ export default function Navbar({ order, profileId, onSwitch }: { order: SectionI
           solid || mobileNav ? 'bg-ink/80 backdrop-blur-xl' : 'bg-gradient-to-b from-black/80 to-transparent'
         }`}
       >
-        <div className="flex items-center gap-8 lg:gap-10">
-          <button type="button" onClick={() => go('top')} className="text-[22px]" aria-label="Back to top">
+        <div className="flex items-center gap-6 xl:gap-10">
+          <button type="button" onClick={() => go('top')} className="shrink-0 whitespace-nowrap text-[22px]" aria-label="Back to top">
             <SeriesMark />
           </button>
-          <nav className="hidden items-center gap-6 lg:flex" aria-label="Sections">
+          <nav className="hidden items-center gap-4 whitespace-nowrap lg:flex xl:gap-6" aria-label="Sections">
             <NavLink label="Home" active={active === 'top'} onClick={() => go('top')} />
             {order.map((id) => (
               <NavLink key={id} label={sectionMeta[id].nav} active={active === id} onClick={() => go(id)} />
@@ -80,7 +80,7 @@ export default function Navbar({ order, profileId, onSwitch }: { order: SectionI
           <button
             type="button"
             onClick={() => go('contact')}
-            className="hidden rounded-full border border-white/15 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] text-bone transition hover:border-crimson-2 hover:text-crimson-2 sm:block"
+            className="hidden whitespace-nowrap rounded-full border border-white/15 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] text-bone transition hover:border-crimson-2 hover:text-crimson-2 sm:block"
           >
             LET&apos;S BUILD
           </button>

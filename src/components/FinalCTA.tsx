@@ -89,7 +89,7 @@ export default function FinalCTA({ onReplay }: { onReplay: () => void }) {
       </div>
 
       <footer className="absolute inset-x-0 bottom-0 px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-center">
-        <div className="mb-2 text-base">
+        <div className="mb-2 text-xl">
           <SeriesMark />
         </div>
         <p className="text-[11px] leading-relaxed text-smoke">

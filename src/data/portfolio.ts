@@ -11,8 +11,6 @@ export const profile = {
   displayName: 'Ipsita Kuanr',
   firstName: 'IPSITA',
   seriesTag: 'THE SERIES',
-  /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A KUANR ORIGINAL',
   role: 'Frontend Developer',
   tagline: ['Frontend Developer', 'React.js · Next.js · TypeScript'],
   intro:
